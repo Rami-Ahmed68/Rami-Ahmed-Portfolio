@@ -1,0 +1,98 @@
+{
+  "works": [
+    {
+      "id": 4,
+      "title": "Smart Citizen — Civil Registry Portal",
+      "description": "Graduation project: a bilingual (Arabic/English) portal for managing citizen and family records. Includes role-based admin permissions, family relationship validation, a statistics dashboard, AI-assisted photo checks and PDF export of family records.",
+      "year": "2026",
+      "status": "Live Demo",
+      "statusType": "live",
+      "tags": ["React", "Chakra UI", "Node.js", "Express", "MongoDB", "PWA"],
+      "images": [
+        "/assets/projects/smart-citizen-app.1.png",
+        "/assets/projects/smart-citizen-app.2.png",
+        "/assets/projects/smart-citizen-app.3.png",
+        "/assets/projects/smart-citizen-app.4.png",
+        "/assets/projects/smart-citizen-app.5.png",
+        "/assets/projects/smart-citizen-app.6.png"
+      ],
+      "links": [
+        {
+          "type": "web",
+          "label": "Live Demo",
+          "url": "https://smart-citizen-app.onrender.com/"
+        },
+        {
+          "type": "github",
+          "label": "Front-End Code",
+          "url": "https://github.com/Rami-Ahmed68/smart-citizen-app"
+        },
+        {
+          "type": "github",
+          "label": "Back-End Code",
+          "url": "https://github.com/Rami-Ahmed68/Smart-Citizen"
+        }
+      ],
+      "demo": {
+        "email": "rami12@gmail.com",
+        "password": "Rami123456"
+      }
+    },
+    {
+      "id": 1,
+      "title": "Markat Hub Store — E-Commerce Platform",
+      "description": "Large-scale commercial e-commerce platform (currently in progress, solo project). Features product catalog, cart, authentication, admin dashboard, scalable state management (Redux), and a security-hardened back-end architecture.",
+      "year": "2024 – Present",
+      "status": "In Progress",
+      "statusType": "progress",
+      "tags": ["React", "Node.js", "MongoDB", "Redux", "Express"],
+      "images": [
+        "/assets/projects/markat.hub.1.png",
+        "/assets/projects/markat.hub.2.png",
+        "/assets/projects/markat.hub.3.png"
+      ],
+      "links": [
+        {
+          "type": "github",
+          "label": "GitHub",
+          "url": "https://github.com/Rami-Ahmed68/Tajir-Store-App"
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "title": "Meal Invoice App — Restaurant Cashier",
+      "description": "A web application that helps restaurants manage orders and invoices from a single interface. Built with React.js as a progressive web app, so it can be installed on mobile devices and used like a native app.",
+      "year": "2024",
+      "status": "Live Demo",
+      "statusType": "live",
+      "tags": ["React", "PWA"],
+      "images": [
+        "/assets/projects/meal-invoice-app.1.png",
+        "/assets/projects/meal-invoice-app.2.png",
+        "/assets/projects/meal-invoice-app.3.png",
+        "/assets/projects/meal-invoice-app.4.png",
+        "/assets/projects/meal-invoice-app.5.png",
+        "/assets/projects/meal-invoice-app.6.png"
+      ],
+      "links": [
+        {
+          "type": "web",
+          "label": "Live Demo",
+          "url": "https://meal-invoice-app-z6h4.vercel.app/"
+        },
+        {
+          "type": "github",
+          "label": "GitHub",
+          "url": "https://github.com/Rami-Ahmed68/meal-invoice-app/"
+        },
+        {
+          "type": "android",
+          "label": "Google Play",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

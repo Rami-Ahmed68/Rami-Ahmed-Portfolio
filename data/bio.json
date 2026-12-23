@@ -1,0 +1,14 @@
+{
+  "name": "Rami Ahmed",
+  "title": "Full-Stack Web Developer",
+  "bio": "Full-stack developer based in Aleppo, building web applications from interface to database. I built a school management system on my own, and I am currently developing an e-commerce platform with authentication and an admin dashboard. I work mainly with JavaScript, Vue, React and Node.js, and I care about clear interfaces and secure, maintainable code.",
+  "email": "ramiahmet68@gmail.com",
+  "phone": "+963 95 261 3461",
+  "location": "Aleppo, Syria",
+  "available": true,
+  "availabilityText": "Available for freelance work",
+  "socials": [
+    { "label": "GitHub", "url": "https://github.com/Rami-Ahmed68" },
+    { "label": "Instagram", "url": "https://instagram.com/ramiahmed.68" }
+  ]
+}

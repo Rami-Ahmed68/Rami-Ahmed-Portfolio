@@ -1,0 +1,32 @@
+{
+  "1": {
+    "problem": "",
+    "role": "Solo developer. The project is still in progress.",
+    "decisions": [],
+    "result": ""
+  },
+  "2": {
+    "problem": "",
+    "role": "Solo developer: front end, REST API, authentication and database design.",
+    "decisions": [],
+    "result": ""
+  },
+  "3": {
+    "problem": "",
+    "role": "",
+    "decisions": [],
+    "result": ""
+  },
+  "4": {
+    "problem": "Paper civil records are easy to lose or damage, hard to search, and make it difficult to link citizens to their families accurately.",
+    "role": "Developer of the graduation project, covering the React front end, the Node.js API and the MongoDB database.",
+    "decisions": [
+      "Authentication with JWT access and refresh tokens, HttpOnly cookies and bcrypt password hashing.",
+      "Two admin levels (super admin and admin) with separate read, create, update and delete permissions.",
+      "Server-side checks on family records, including gender, minimum age, spouse limits, prohibited marriages and duplicates.",
+      "Input validation with Joi and temporary blocking of clients that send too many requests.",
+      "Uploaded photos are checked with Cohere AI for a human face, and for consistency with the entered gender and age."
+    ],
+    "result": "A deployed web app with a statistics dashboard, PDF export of family records, Arabic and English support with RTL, dark mode and PWA installation."
+  }
+}

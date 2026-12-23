@@ -1,0 +1,116 @@
+.home {
+  --accent: #1e3a8a;
+  --accent-text: #ffffff;
+}
+[data-theme="dark"] .home {
+  --accent: #93c5fd;
+  --accent-text: #0b0b0b;
+}
+.home-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 6vw, 3.75rem);
+  line-height: 1.15;
+}
+.home-role {
+  color: var(--accent);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+.home-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.home-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #15803d;
+}
+.home-bio {
+  max-width: 65ch;
+  margin: 1.75rem 0;
+  font-size: 1.05rem;
+}
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+}
+.home-button {
+  padding: 0.35rem 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition:
+    border-color 0.2s,
+    opacity 0.2s;
+}
+.home-button:hover {
+  border-color: var(--accent);
+}
+.home-button--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+.home-button--primary:hover {
+  opacity: 0.88;
+}
+.home-details {
+  padding: 0.25rem 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+.home-details > div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.85rem 0;
+}
+.home-details > div + div {
+  border-top: 1px solid var(--border);
+}
+.home-details dt {
+  color: var(--muted);
+}
+.home-details dd {
+  overflow-wrap: anywhere;
+}
+.home-details a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.home-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.home-chip {
+  padding: 0.1rem 0.6rem;
+  border-radius: 6px;
+  background: var(--hover);
+  font-size: 0.83rem;
+  font-weight: 500;
+}
+.home-socials {
+  display: flex;
+  gap: 1.25rem;
+}
+@media (max-width: 480px) {
+  .home-details > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+  }
+}

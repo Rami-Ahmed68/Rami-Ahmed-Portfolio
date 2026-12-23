@@ -1,0 +1,182 @@
+{
+  "categories": [
+    {
+      "name": "Front-End",
+      "items": [
+        {
+          "name": "JavaScript (ES6+)",
+          "checked": true
+        },
+        {
+          "name": "React.js",
+          "checked": true
+        },
+        {
+          "name": "Next.js",
+          "checked": true
+        },
+        {
+          "name": "Vue.js",
+          "checked": true
+        },
+        {
+          "name": "Nuxt.js",
+          "checked": true
+        },
+        {
+          "name": "Redux",
+          "checked": true
+        },
+        {
+          "name": "Pinia",
+          "checked": true
+        },
+        {
+          "name": "Vuex",
+          "checked": true
+        },
+        {
+          "name": "Chakra UI",
+          "checked": true
+        },
+        {
+          "name": "Vuetify",
+          "checked": true
+        },
+        {
+          "name": "PWA",
+          "checked": true
+        },
+        {
+          "name": "i18n / RTL",
+          "checked": true
+        },
+        {
+          "name": "HTML5",
+          "checked": true
+        },
+        {
+          "name": "CSS3",
+          "checked": true
+        },
+        {
+          "name": "Sass",
+          "checked": true
+        },
+        {
+          "name": "TypeScript",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "name": "Back-End",
+      "items": [
+        {
+          "name": "Node.js",
+          "checked": true
+        },
+        {
+          "name": "Express.js",
+          "checked": true
+        },
+        {
+          "name": "RESTful APIs",
+          "checked": true
+        }
+      ]
+    },
+    {
+      "name": "Databases",
+      "items": [
+        {
+          "name": "MongoDB",
+          "checked": true
+        },
+        {
+          "name": "Mongoose",
+          "checked": true
+        },
+        {
+          "name": "MongoDB Atlas",
+          "checked": true
+        },
+        {
+          "name": "SQL",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "items": [
+        {
+          "name": "JWT Authentication",
+          "checked": true
+        },
+        {
+          "name": "Password Hashing (bcrypt)",
+          "checked": true
+        },
+        {
+          "name": "Input Validation (Joi)",
+          "checked": true
+        },
+        {
+          "name": "Rate Limiting",
+          "checked": true
+        },
+        {
+          "name": "XSS Protection",
+          "checked": true
+        },
+        {
+          "name": "Injection Prevention",
+          "checked": true
+        },
+        {
+          "name": "Secure Configuration",
+          "checked": true
+        }
+      ]
+    },
+    {
+      "name": "Tools & Testing",
+      "items": [
+        {
+          "name": "Git",
+          "checked": true
+        },
+        {
+          "name": "GitHub",
+          "checked": true
+        },
+        {
+          "name": "Command Line (CLI)",
+          "checked": true
+        },
+        {
+          "name": "Jest",
+          "checked": false
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "items": [
+        {
+          "name": "Photoshop",
+          "checked": true
+        },
+        {
+          "name": "UI/UX Fundamentals",
+          "checked": true
+        },
+        {
+          "name": "Advertising Design",
+          "checked": true
+        }
+      ]
+    }
+  ]
+}

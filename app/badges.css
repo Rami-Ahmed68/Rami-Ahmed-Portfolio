@@ -1,0 +1,153 @@
+/* ألوان الـ badges */
+.c-blue,
+.tag--blue {
+  --c: #3b82f6;
+}
+.c-teal,
+.tag--teal {
+  --c: #14b8a6;
+}
+.c-amber,
+.tag--amber,
+.status--progress {
+  --c: #f59e0b;
+}
+.c-purple,
+.tag--purple {
+  --c: #8b5cf6;
+}
+.c-cyan,
+.tag--cyan {
+  --c: #06b6d4;
+}
+.c-red {
+  --c: #ef4444;
+}
+.c-pink {
+  --c: #ec4899;
+}
+.c-green,
+.status--live {
+  --c: #22c55e;
+}
+.tag--default,
+.year-badge {
+  --c: #64748b;
+}
+.status--legacy {
+  --c: #ef4444;
+}
+
+.badge,
+.tag,
+.status,
+.year-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px; /* md */
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.5;
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--c) 40%, transparent);
+  /* مزج مع لون النص الأصلي ليبقى واضحاً بالفاتح والغامق */
+  color: color-mix(in srgb, var(--c) 70%, currentColor);
+}
+
+.badge-list,
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+.category-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.category-title::before {
+  content: "";
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+/* ---------- الرئيسية ---------- */
+.hero > .badge {
+  margin-bottom: 1.5rem;
+}
+.hero .badge-list {
+  margin-bottom: 1.5rem;
+}
+.hero h1 {
+  width: fit-content;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.contact-item > .badge {
+  align-self: flex-start;
+}
+.contact-item a.c-blue,
+.contact-item a.c-purple {
+  color: color-mix(in srgb, var(--c) 80%, var(--text));
+  font-weight: 600;
+}
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse-dot {
+    animation: none;
+  }
+}
+
+/* ---------- المهارات ---------- */
+.category-title .badge {
+  margin-inline-start: auto;
+}
+
+/* ---------- دليل حالات المشاريع ---------- */
+.status-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.legend-item::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--c);
+}
+.legend-item--live {
+  --c: #22c55e;
+}
+.legend-item--progress {
+  --c: #f59e0b;
+}
+.legend-item--legacy {
+  --c: #ef4444;
+}
