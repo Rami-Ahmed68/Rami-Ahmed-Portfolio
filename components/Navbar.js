@@ -10,6 +10,7 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/skills", label: "Skills" },
   { href: "/works", label: "Works" },
+  { href: "/resume", label: "Resume" },
 ];
 
 export default function Navbar() {
