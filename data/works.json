@@ -56,11 +56,6 @@
           "type": "web",
           "label": "Live Demo",
           "url": "https://markathub.com"
-        },
-        {
-          "type": "github",
-          "label": "GitHub",
-          "url": "https://github.com/Rami-Ahmed68/Tajir-Store-App"
         }
       ]
     },
